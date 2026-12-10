@@ -22,7 +22,7 @@ Worst call: Oyonnax by 13.7 — actual Oyonnax by 56.
 
 ## Lineup Model
 
-On the 32 matches with lineup data (74.0% coverage), called 19 winners (59.0%) with an average margin error of 13.7 points.
+On the 33 matches with lineup data (77.0% coverage), called 20 winners (61.0%) with an average margin error of 13.4 points.
 
 ## By Competition
 |Competition|Matches|Winners|Win %|
