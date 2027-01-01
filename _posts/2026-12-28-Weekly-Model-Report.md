@@ -12,17 +12,17 @@ How the model did across every competition, Dec 25 – Dec 28, 2026.
 
 ## Club Model
 
-Called 26 of 34 winners (76.0%), with an average margin error of 9.6 points (90-day average: 14.2).
+Called 26 of 34 winners (76.0%), with an average margin error of 9.4 points (90-day average: 14.1).
 
 
-Best call: Dragons by 2.6 — actual Dragons by 3.
+Best call: Montpellier Herault by 14.0 — actual Montpellier Herault by 14.
 
 
-Worst call: Kubota Spears by 24.3 — actual Kubota Spears by 52.
+Worst call: Coventry by 14.1 — actual Coventry by 42.
 
 ## Lineup Model
 
-On the 24 matches with lineup data (71.0% coverage), called 18 winners (75.0%) with an average margin error of 11.0 points.
+On the 23 matches with lineup data (68.0% coverage), called 19 winners (83.0%) with an average margin error of 10.7 points.
 
 ## By Competition
 |Competition|Matches|Winners|Win %|
